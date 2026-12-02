@@ -1,0 +1,31 @@
+cmake_minimum_required(VERSION 3.18)
+
+project(DiscreteNN LANGUAGES CXX)
+
+find_package(OpenCV REQUIRED)
+
+
+set(CMAKE_CXX_STANDARD 17)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+set(CMAKE_EXPORT_COMPILE_COMMANDS ON)   # build/compile_commands.json for IntelliSense
+
+add_executable(NNMain
+    NNMain.cpp
+    NNNetwork.cpp
+    RoomModel.cpp
+    RoomPlot.cpp
+    NNLayer.hpp
+    NNNode.hpp
+    NNNetwork.hpp
+    RoomModel.hpp
+    RoomPlot.hpp
+)
+
+target_include_directories(NNMain PRIVATE ${OpenCV_INCLUDE_DIRS})
+target_link_libraries(NNMain PRIVATE ${OpenCV_LIBS})
+
+if(MSVC)
+    target_compile_options(NNMain PRIVATE /W4)
+else()
+    target_compile_options(NNMain PRIVATE -Wall -Wextra)
+endif()
