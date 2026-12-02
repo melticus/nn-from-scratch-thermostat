@@ -100,6 +100,11 @@ The window keeps the last 14 days of samples and the room model keeps 1 day, so 
 
 ## Documentation
 
+The code documentation, with all the formulas, is online at
+**https://&lt;your-username&gt;.github.io/TemperatureMeasureNN/**. It is rebuilt automatically from the source whenever the code changes.
+
+To build it yourself:
+
 ```bash
 sudo apt install doxygen
 doxygen
@@ -127,4 +132,4 @@ Developed with help from Claude (Anthropic), especially for the OpenCV visualisa
 
 ## License
 
-<!-- Choose a license, e.g. MIT, and add a LICENSE file -->
+This project is released under the [MIT License](LICENSE). You are free to use, copy, modify and share the code, including in other projects, as long as the copyright notice and licence text are kept.
